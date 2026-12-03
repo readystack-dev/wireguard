@@ -6,9 +6,9 @@
       "ref": "golang:1.27.4-bookworm@sha256:4fa7c968ba93f1635670522dbb01a2c78150443e1385746924566079f36570ea"
     },
     {
-      "digest": "sha256:9a04f13b3f80ef056361e30868593b1cfd2279fe19e4081cb93a90bf56819d6a",
-      "layout": "bases/ubuntu_24.04_9c7f200c07e3.oci",
-      "ref": "ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289"
+      "digest": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
+      "layout": "bases/ubuntu_24.04_261d8cb462e9.oci",
+      "ref": "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2"
     }
   ],
   "engine": {
@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1795164637,
-    "tree_hash": "sha256:e6808aa1e9772d96181fdbc9a8b8f19becfe9ef462a90b2f368e7381a2b305aa"
+    "source_date_epoch": 1796194331,
+    "tree_hash": "sha256:252e225b5a5d157fa3ef52953078da4319568882d6e66365e7605f0172cc901b"
   },
   "probe": {
     "exec": "wg show interfaces | grep -q .",
@@ -31,8 +31,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:5eb16d6a5dff03e4b1a921d392b7a2e7d7214fd2d7fedf82e1aa469a5191ca58",
-    "image_manifest_digest": "sha256:30ed604f9c8dd949def2a1a506cca1d44ab23575d82365c69a39b0eb1cfdb49e",
-    "name": "docker.io/readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r6"
+    "config_digest": "sha256:f101d02a0425b5aff4d816f799ef723a4fa21e6e5a82a8cc36315712de5925f3",
+    "image_manifest_digest": "sha256:12ca8efa4bc81c7f7a8715d8dfe8aff574c7d612a886e5f8c56a8bf7f7add462",
+    "name": "docker.io/readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r7"
   }
 }
