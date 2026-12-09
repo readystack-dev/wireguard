@@ -1,15 +1,15 @@
-# WireGuard 0.0.20250522 — ReadyStack release `0.0.20250522-CE-ubuntu24.04-r7`
+# WireGuard 0.0.20250522 — ReadyStack release `0.0.20250522-CE-ubuntu24.04-r8`
 
-Generated 2026-12-03 from this release's build records and strategy. Statements that come from a single record name it in brackets; the others come from this release's strategy and build log.
+Generated 2026-12-09 from this release's build records and strategy. Statements that come from a single record name it in brackets; the others come from this release's strategy and build log.
 
 ## Release
 
-- **Image:** `readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r7` (linux/amd64). Index digest `sha256:e418f349cbc2aeb2ba1359941c52f82aace9378905e1b5deb972e68353d761fc` [`docs/provenance/LOCKED_DIGEST.txt`].
-- **Image manifest digest:** `sha256:12ca8efa4bc81c7f7a8715d8dfe8aff574c7d612a886e5f8c56a8bf7f7add462` [`TARGET_DIGEST.txt`].
+- **Image:** `readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r8` (linux/amd64). Index digest `sha256:d2410e2530e1a3a3a8144fa8c5b9393a8b96d791c176c355b0853a92a9e9cfd2` [`docs/provenance/LOCKED_DIGEST.txt`].
+- **Image manifest digest:** `sha256:0a5f3910459a781440ee65e23f5994d788defb06d6bf5e48c7ceac518ba890aa` [`TARGET_DIGEST.txt`].
 - **Upstream:** WireGuard 0.0.20250522 from https://git.zx2c4.com/wireguard-go [`docs/provenance/BUILD_RECIPE.json`].
 - **Base image:** none (`FROM scratch`): a chiselled Ubuntu 24.04 runtime, the files Canonical's chisel cut from Ubuntu's own packages (`vendored/chisel/slices.txt`, `vendored/chisel/packages.tsv`); runtime user `wireguard`.
 - **Build:** `source-rebuild-go`, compiled offline with `--network=none`.
-- **Supersedes:** ReadyStack release `0.0.20250522-CE-ubuntu24.04-r6`.
+- **Supersedes:** ReadyStack release `0.0.20250522-CE-ubuntu24.04-r7`.
 
 ## What changed in this release
 
@@ -18,20 +18,20 @@ Generated 2026-12-03 from this release's build records and strategy. Statements 
   - `golang.org/x/crypto` raised from upstream's `v0.37.0` to at least `v0.57.0` (shipped: `v0.58.0`)
   - `golang.org/x/net` raised from upstream's `v0.39.0` to at least `v0.62.0` (shipped: `v0.62.0`)
   - `golang.org/x/sys` raised from upstream's `v0.32.0` to at least `v0.48.0` (shipped: `v0.49.0`)
-- WireGuard 0.0.20250522 is unchanged from the release this supersedes (0.0.20250522-CE-ubuntu24.04-r6); this release rebuilds it. Changes: the image is rebuilt on the current ubuntu:24.04 image (sha256:261d8cb462e9…), which its maintainers updated after 0.0.20250522-CE-ubuntu24.04-r6 was built on sha256:9c7f200c07e3…. Settings, ports and data volumes are those of 0.0.20250522-CE-ubuntu24.04-r6: replace the container with this image on the same volumes.
+- WireGuard 0.0.20250522 is unchanged from the release this supersedes (0.0.20250522-CE-ubuntu24.04-r7); this release rebuilds it. Changes: libc6 moves from 2.39-0ubuntu8.12 to 2.39-0ubuntu8.13 (CVE-2026-136270). Settings, ports and data volumes are those of 0.0.20250522-CE-ubuntu24.04-r7: replace the container with this image on the same volumes.
 
-## Security status at release (measured 2026-12-03)
+## Security status at release (measured 2026-12-09)
 
 - **Docker Scout:** 0 fixable critical/high vulnerabilities; runs as `wireguard` (non-root); SBOM + provenance attestations present (SPDX SBOM + SLSA v1) [`docs/provenance/SCOUT_VERDICT.json`].
 - **OSV cross-check:** no fixable critical/high vulnerability beyond Docker Scout's findings.
-- **Signature:** cosign signature verified by ReadyStack's release gate before publishing; check it yourself with `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r7` (signatures are recorded in the public Sigstore transparency log).
+- **Signature:** cosign signature verified by ReadyStack's release gate before publishing; check it yourself with `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r8` (signatures are recorded in the public Sigstore transparency log).
 - **ReadyStack release check at release:** passed (ReadyStack's own test, not a Docker Scout grade). Vulnerabilities are disclosed every day and the image never changes, so it is re-checked daily, beside Docker Scout's own dated grade, at https://readystack.dev/queue.
 - **Before exposing this service:** The container needs --cap-add NET_ADMIN and --device /dev/net/tun (and only these): NET_ADMIN lets the container's processes reconfigure the container's own network namespace, not the host's; it is still a privilege, so grant it to this image only.
 - **Before exposing this service:** /config/wg0.conf holds the interface's private key: keep the volume private (the file is written mode 600).
 
 ## Reproducibility
 
-Rebuilds offline from this archive to the identical image digest `sha256:12ca8efa4bc81c7f7a8715d8dfe8aff574c7d612a886e5f8c56a8bf7f7add462`: run `./BUILD_OFFLINE.sh`, then `./VERIFY_OFFLINE.sh` (add `--online` to confirm the Docker Hub tag holds the same digest). Before publishing, ReadyStack rebuilt the kit with `./BUILD_OFFLINE.sh` and compared the result with the published digest [`docs/provenance/REPRO_VERIFICATION.json`], then ran `./BUILD_OFFLINE.sh` and `./VERIFY_OFFLINE.sh` from this archive (without `--online`).
+Rebuilds offline from this archive to the identical image digest `sha256:0a5f3910459a781440ee65e23f5994d788defb06d6bf5e48c7ceac518ba890aa`: run `./BUILD_OFFLINE.sh`, then `./VERIFY_OFFLINE.sh` (add `--online` to confirm the Docker Hub tag holds the same digest). Before publishing, ReadyStack rebuilt the kit with `./BUILD_OFFLINE.sh` and compared the result with the published digest [`docs/provenance/REPRO_VERIFICATION.json`], then ran `./BUILD_OFFLINE.sh` and `./VERIFY_OFFLINE.sh` from this archive (without `--online`).
 
 ## Validation
 
@@ -39,14 +39,14 @@ Rebuilds offline from this archive to the identical image digest `sha256:12ca8ef
 
 ## Known issues
 
-- None found (reviewed by held semantic review (Claude) on 2026-12-03).
+- None found (reviewed by held semantic review (Claude) on 2026-12-09).
 
 ## Verify this archive
 
 ```
 sha256sum -c CHECKSUMS.sha256
 ./BUILD_OFFLINE.sh && ./VERIFY_OFFLINE.sh --online
-cosign verify --key https://readystack.dev/keys/cosign.pub readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r7
+cosign verify --key https://readystack.dev/keys/cosign.pub readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r8
 ```
 
 ReadyStack records every signature in the public Sigstore transparency log (Rekor), so the command needs no extra flags.

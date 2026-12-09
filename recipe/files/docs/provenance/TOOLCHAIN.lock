@@ -39,6 +39,11 @@
       "min_version": "1.20.1-6ubuntu2.12",
       "package": "libkrb5support0",
       "reason": "USN-9202-1: libkrb5support0 1.20.1-6ubuntu2.10 -> 1.20.1-6ubuntu2.12"
+    },
+    {
+      "min_version": "2.39-0ubuntu8.13",
+      "package": "libc6",
+      "reason": "CVE-2026-136270: libc6 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
     }
   ],
   "binaries_from_component_images": [],
@@ -58,7 +63,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1397,
+  "chain_id": 1516,
   "dep_bumps": [
     {
       "module": "golang.org/x/crypto",
@@ -79,13 +84,13 @@
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:4fa7c968ba93f1635670522dbb01a2c78150443e1385746924566079f36570ea",
-      "ref": "golang:1.27.4-bookworm",
+      "digest": "sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f",
+      "ref": "golang:1.27.5-bookworm",
       "role": "builder"
     },
     {
-      "digest": "sha256:4fa7c968ba93f1635670522dbb01a2c78150443e1385746924566079f36570ea",
-      "ref": "golang:1.27.4-bookworm",
+      "digest": "sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f",
+      "ref": "golang:1.27.5-bookworm",
       "role": "offline_builder"
     },
     {
@@ -141,15 +146,15 @@
       "CGO_ENABLED": "0",
       "GOTOOLCHAIN": "local"
     },
-    "builder_image": "golang:1.27.4-bookworm",
+    "builder_image": "golang:1.27.5-bookworm",
     "commit": "f333402bd9cbe0f3eeb02507bd14e23d7d639280",
     "commit_epoch": 1747871102,
     "go_module_root": "golang.zx2c4.com/wireguard",
     "ref": "0.0.20250522",
     "repo": "https://git.zx2c4.com/wireguard-go",
-    "source_date_epoch": 1796194331,
+    "source_date_epoch": 1796786730,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 0.0.20250522-CE-ubuntu24.04-r7 was cut (2026-12-02T06:52:11Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit f333402bd9cb, dated 2025-05-21T23:45:02Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release 0.0.20250522-CE-ubuntu24.04-r8 was cut (2026-12-09T03:25:30Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit f333402bd9cb, dated 2025-05-21T23:45:02Z (source.commit_epoch)."
   },
   "version": "0.0.20250522"
 }
