@@ -44,6 +44,11 @@
       "min_version": "2.39-0ubuntu8.13",
       "package": "libc6",
       "reason": "CVE-2026-136270: libc6 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
+    },
+    {
+      "min_version": "1.35+dfsg-3ubuntu0.5",
+      "package": "tar",
+      "reason": "CVE-2026-18477, CVE-2026-18508: tar 1.35+dfsg-3ubuntu0.4 -> 1.35+dfsg-3ubuntu0.5"
     }
   ],
   "binaries_from_component_images": [],
@@ -63,7 +68,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1516,
+  "chain_id": 1639,
   "dep_bumps": [
     {
       "module": "golang.org/x/crypto",
@@ -72,8 +77,8 @@
     },
     {
       "module": "golang.org/x/net",
-      "to": "v0.62.0",
-      "why": "GO-2026-6860, GO-2026-6866: golang.org/x/net v0.60.0 -> 0.62.0 (was v0.60.0)"
+      "to": "v0.64.0",
+      "why": "CVE-2026-97044, CVE-2026-97047: golang.org/x/net 0.62.0 -> 0.64.0 (was v0.62.0)"
     },
     {
       "module": "golang.org/x/sys",
@@ -94,7 +99,7 @@
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
+      "digest": "sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -152,9 +157,9 @@
     "go_module_root": "golang.zx2c4.com/wireguard",
     "ref": "0.0.20250522",
     "repo": "https://git.zx2c4.com/wireguard-go",
-    "source_date_epoch": 1796786730,
+    "source_date_epoch": 1797396565,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 0.0.20250522-CE-ubuntu24.04-r8 was cut (2026-12-09T03:25:30Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit f333402bd9cb, dated 2025-05-21T23:45:02Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release 0.0.20250522-CE-ubuntu24.04-r9 was cut (2026-12-16T04:49:25Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit f333402bd9cb, dated 2025-05-21T23:45:02Z (source.commit_epoch)."
   },
   "version": "0.0.20250522"
 }

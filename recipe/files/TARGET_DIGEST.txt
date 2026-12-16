@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:0a5f3910459a781440ee65e23f5994d788defb06d6bf5e48c7ceac518ba890aa
-config_digest=sha256:3f0596096c2e78fdbcaf2352f2695208d6204d997aacfa79f5d71f6af5bac1fb
-tag=readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r8
+image_manifest_digest=sha256:673d1934e5d635030daa83be48f4a6d698fcbec6d8ee22a650fe2f098fc94cb7
+config_digest=sha256:8dd4c31fd505d4503b5ebd9dd75cc855c2c670cadcd979e2f57cbf533b4c4b10
+tag=readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r9
 probe_port=51820
 probe_path=/
 probe_timeout=180
