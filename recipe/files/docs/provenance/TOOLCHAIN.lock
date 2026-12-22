@@ -21,24 +21,24 @@
       "reason": "USN-9200-1: libelf1t64 0.190-1.1ubuntu0.1 -> 0.190-1.1ubuntu0.2"
     },
     {
-      "min_version": "1.20.1-6ubuntu2.12",
+      "min_version": "1.20.1-6ubuntu2.13",
       "package": "libgssapi-krb5-2",
-      "reason": "USN-9202-1: libgssapi-krb5-2 1.20.1-6ubuntu2.10 -> 1.20.1-6ubuntu2.12"
+      "reason": "USN-9887-1: libgssapi-krb5-2 1.20.1-6ubuntu2.12 -> 1.20.1-6ubuntu2.13"
     },
     {
-      "min_version": "1.20.1-6ubuntu2.12",
+      "min_version": "1.20.1-6ubuntu2.13",
       "package": "libk5crypto3",
-      "reason": "USN-9202-1: libk5crypto3 1.20.1-6ubuntu2.10 -> 1.20.1-6ubuntu2.12"
+      "reason": "USN-9887-1: libk5crypto3 1.20.1-6ubuntu2.12 -> 1.20.1-6ubuntu2.13"
     },
     {
-      "min_version": "1.20.1-6ubuntu2.12",
+      "min_version": "1.20.1-6ubuntu2.13",
       "package": "libkrb5-3",
-      "reason": "USN-9202-1: libkrb5-3 1.20.1-6ubuntu2.10 -> 1.20.1-6ubuntu2.12"
+      "reason": "USN-9887-1: libkrb5-3 1.20.1-6ubuntu2.12 -> 1.20.1-6ubuntu2.13"
     },
     {
-      "min_version": "1.20.1-6ubuntu2.12",
+      "min_version": "1.20.1-6ubuntu2.13",
       "package": "libkrb5support0",
-      "reason": "USN-9202-1: libkrb5support0 1.20.1-6ubuntu2.10 -> 1.20.1-6ubuntu2.12"
+      "reason": "USN-9887-1: libkrb5support0 1.20.1-6ubuntu2.12 -> 1.20.1-6ubuntu2.13"
     },
     {
       "min_version": "2.39-0ubuntu8.13",
@@ -68,7 +68,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1639,
+  "chain_id": 1718,
   "dep_bumps": [
     {
       "module": "golang.org/x/crypto",
@@ -157,9 +157,9 @@
     "go_module_root": "golang.zx2c4.com/wireguard",
     "ref": "0.0.20250522",
     "repo": "https://git.zx2c4.com/wireguard-go",
-    "source_date_epoch": 1797396565,
+    "source_date_epoch": 1797919603,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 0.0.20250522-CE-ubuntu24.04-r9 was cut (2026-12-16T04:49:25Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit f333402bd9cb, dated 2025-05-21T23:45:02Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release 0.0.20250522-CE-ubuntu24.04-r10 was cut (2026-12-22T06:06:43Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit f333402bd9cb, dated 2025-05-21T23:45:02Z (source.commit_epoch)."
   },
   "version": "0.0.20250522"
 }

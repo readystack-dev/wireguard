@@ -2,17 +2,15 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fwireguard-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/wireguard) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/wireguard)](https://hub.docker.com/r/readystack/wireguard) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/wireguard) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fwireguard-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/wireguard) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/wireguard)](https://hub.docker.com/r/readystack/wireguard)
 
 # WireGuard: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r9`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r10`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [0.0.20250522-CE-ubuntu24.04-r9](https://github.com/readystack-dev/wireguard/releases/tag/0.0.20250522-CE-ubuntu24.04-r9)
-- Image: [`docker.io/readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r9`](https://hub.docker.com/r/readystack/wireguard/tags), manifest digest `sha256:673d1934e5d635030daa83be48f4a6d698fcbec6d8ee22a650fe2f098fc94cb7`
+- Release: [0.0.20250522-CE-ubuntu24.04-r10](https://github.com/readystack-dev/wireguard/releases/tag/0.0.20250522-CE-ubuntu24.04-r10)
+- Image: [`docker.io/readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r10`](https://hub.docker.com/r/readystack/wireguard/tags), manifest digest `sha256:89178902ec7d9bc2df1a5c6ed3144b3c17a6204903225b5c4290c8006bed6f6d`
 - Product page: https://readystack.dev/products/wireguard
-- Source and build recipe: https://readystack.dev/products/wireguard/recipe
-- Build trail: https://readystack.dev/products/wireguard/trail/0.0.20250522-CE-ubuntu24.04-r9
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=wireguard
 
 ## The image
@@ -29,23 +27,11 @@ A typical use: A small company needs staff laptops to reach servers on its offic
 
 From the upstream project's own description: https://www.wireguard.com/, https://git.zx2c4.com/wireguard-go/about/.
 
-## This release
-
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-16 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
-  - Docker Scout counts 37 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
-- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
-- Runs as a non-root user (`wireguard`).
-- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-16; the rebuilt image digest is the published one.
-- Base: Ubuntu 24.04.
-
-The current grade, measured again every day, is on https://readystack.dev/products/wireguard.
-
 WireGuard is distributed under its upstream licence (MIT AND GPL-2.0-only); the kit contains upstream's source under that licence, and each vendored component under its own.
 
 ## Download
 
-From the [0.0.20250522-CE-ubuntu24.04-r9 release](https://github.com/readystack-dev/wireguard/releases/tag/0.0.20250522-CE-ubuntu24.04-r9): `ReadyStack-wireguard-0.0.20250522-CE-ubuntu24.04-r9.tar.gz` (444.8 MB), SHA-256 `bb1287bf1e53497fa1ebacc9821432e41f9d55de92ee56e8f47d4c5a1323f7c6`.
+From the [0.0.20250522-CE-ubuntu24.04-r10 release](https://github.com/readystack-dev/wireguard/releases/tag/0.0.20250522-CE-ubuntu24.04-r10): `ReadyStack-wireguard-0.0.20250522-CE-ubuntu24.04-r10.tar.gz` (444.8 MB), SHA-256 `710b3179183bb122d09c7c7d91539b236e69a8c0bf4a724ef3ff74f88e5b1689`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +43,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-wireguard-0.0.20250522-CE-ubuntu24.04-r9.rebuild.json.sigstore ReadyStack-wireguard-0.0.20250522-CE-ubuntu24.04-r9.rebuild.json
+  --bundle ReadyStack-wireguard-0.0.20250522-CE-ubuntu24.04-r10.rebuild.json.sigstore ReadyStack-wireguard-0.0.20250522-CE-ubuntu24.04-r10.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-wireguard-0.0.20250522-CE-ubuntu24.04-r9.tar.gz
-cd 0.0.20250522-CE-ubuntu24.04-r9
+tar -xpzf ReadyStack-wireguard-0.0.20250522-CE-ubuntu24.04-r10.tar.gz
+cd 0.0.20250522-CE-ubuntu24.04-r10
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-wireguard-0.0.20250522-CE-ubuntu24.04-r9.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-wireguard-0.0.20250522-CE-ubuntu24.04-r10.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 

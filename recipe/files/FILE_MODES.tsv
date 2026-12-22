@@ -13,7 +13,6 @@
 664	SOURCE_DATE_EPOCH.txt
 664	TARGET_DIGEST.txt
 755	VERIFY_OFFLINE.sh
-775	apt
 775	bases
 775	bases/golang_1.27.5-bookworm_d4287285014a.oci
 775	bases/golang_1.27.5-bookworm_d4287285014a.oci/blobs
@@ -276,12 +275,12 @@
 644	vendored/chisel/debs/libcom-err2_1.47.0-2.4~exp1ubuntu4.1.deb
 644	vendored/chisel/debs/libdb5.3t64_5.3.28+dfsg2-7.deb
 644	vendored/chisel/debs/libelf1t64_0.190-1.1ubuntu0.2.deb
-644	vendored/chisel/debs/libgssapi-krb5-2_1.20.1-6ubuntu2.12.deb
+644	vendored/chisel/debs/libgssapi-krb5-2_1.20.1-6ubuntu2.13.deb
 644	vendored/chisel/debs/libidn2-0_2.3.7-2build1.1.deb
-644	vendored/chisel/debs/libk5crypto3_1.20.1-6ubuntu2.12.deb
+644	vendored/chisel/debs/libk5crypto3_1.20.1-6ubuntu2.13.deb
 644	vendored/chisel/debs/libkeyutils1_1.6.3-3build1.deb
-644	vendored/chisel/debs/libkrb5-3_1.20.1-6ubuntu2.12.deb
-644	vendored/chisel/debs/libkrb5support0_1.20.1-6ubuntu2.12.deb
+644	vendored/chisel/debs/libkrb5-3_1.20.1-6ubuntu2.13.deb
+644	vendored/chisel/debs/libkrb5support0_1.20.1-6ubuntu2.13.deb
 644	vendored/chisel/debs/libmnl0_1.0.5-2build1.deb
 644	vendored/chisel/debs/libpcre2-8-0_10.42-4ubuntu2.2.deb
 644	vendored/chisel/debs/libselinux1_3.5-2ubuntu2.1.deb
