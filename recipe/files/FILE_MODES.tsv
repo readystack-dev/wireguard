@@ -268,7 +268,7 @@
 644	vendored/chisel/debs/iputils-ping_3:20240117-1ubuntu0.1.deb
 644	vendored/chisel/debs/libacl1_2.3.2-1build1.1.deb
 644	vendored/chisel/debs/libbpf1_1:1.3.0-2ubuntu0.1.deb
-644	vendored/chisel/debs/libc6_2.39-0ubuntu8.13.deb
+644	vendored/chisel/debs/libc6_2.39-0ubuntu8.14.deb
 644	vendored/chisel/debs/libcap-ng0_0.8.4-2build2.deb
 644	vendored/chisel/debs/libcap2-bin_1:2.66-5ubuntu2.4.deb
 644	vendored/chisel/debs/libcap2_1:2.66-5ubuntu2.4.deb

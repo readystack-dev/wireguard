@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1797919603,
-    "tree_hash": "sha256:3a6079039b2bd9e877784be14a92e47eef6badff651efcaab48e153a99d0556c"
+    "source_date_epoch": 1798106666,
+    "tree_hash": "sha256:44e62393fa634df068accd2e513d72bbb9b98fb84c90a48dddbd5266e8005185"
   },
   "probe": {
     "exec": "wg show interfaces | grep -q .",
@@ -31,8 +31,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:10cd83f8ec84f08e6f0ac86d3d9c04da7f2ff76bb0b2fd2e7fac9e05613d1d7b",
-    "image_manifest_digest": "sha256:f7b4d018b4d9fa5bc491fa87c4086aba93d1ab5a593154a58ab90e2a6851729d",
-    "name": "docker.io/readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r10"
+    "config_digest": "sha256:cc29a07c3de321dcbbe9d3a76fd8cab6b738035cb4ad86b5e10b0e0fd94290e0",
+    "image_manifest_digest": "sha256:e185197146922f5bd00bfd5a3a629001b297a7dea5a51e8e693fdfb73b378c29",
+    "name": "docker.io/readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r11"
   }
 }
