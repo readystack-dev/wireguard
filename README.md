@@ -2,15 +2,17 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fwireguard-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/wireguard) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/wireguard)](https://hub.docker.com/r/readystack/wireguard)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fwireguard-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/wireguard) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/wireguard)](https://hub.docker.com/r/readystack/wireguard) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/wireguard) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
 
 # WireGuard: ReadyStack build kit
 
 The offline build kit for the Docker image `readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r11`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
 - Release: [0.0.20250522-CE-ubuntu24.04-r11](https://github.com/readystack-dev/wireguard/releases/tag/0.0.20250522-CE-ubuntu24.04-r11)
-- Image: [`docker.io/readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r11`](https://hub.docker.com/r/readystack/wireguard/tags), manifest digest `sha256:9381705c3fd116b12f18f9382247585d114da5d939bf865e37e1ffa49616562a`
+- Image: [`docker.io/readystack/wireguard:0.0.20250522-CE-ubuntu24.04-r11`](https://hub.docker.com/r/readystack/wireguard/tags), manifest digest `sha256:e185197146922f5bd00bfd5a3a629001b297a7dea5a51e8e693fdfb73b378c29`
 - Product page: https://readystack.dev/products/wireguard
+- Source and build recipe: https://readystack.dev/products/wireguard/recipe
+- Build trail: https://readystack.dev/products/wireguard/trail/0.0.20250522-CE-ubuntu24.04-r11
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=wireguard
 
 ## The image
@@ -26,6 +28,18 @@ WireGuard is a simple, modern VPN that uses current cryptography. Peers authenti
 A typical use: A small company needs staff laptops to reach servers on its office network. A WireGuard endpoint at the office holds each laptop's public key and allowed addresses; each laptop connects with a short configuration file, and the tunnel keeps working as the laptop moves between networks.
 
 From the upstream project's own description: https://www.wireguard.com/, https://git.zx2c4.com/wireguard-go/about/.
+
+## This release
+
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-24 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+  - Docker Scout counts 37 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
+- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
+- Runs as a non-root user (`wireguard`).
+- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
+- Rebuilt from this kit with network egress blocked on 2026-12-24; the rebuilt image digest is the published one.
+- Base: Ubuntu 24.04.
+
+The current grade, measured again every day, is on https://readystack.dev/products/wireguard.
 
 WireGuard is distributed under its upstream licence (MIT AND GPL-2.0-only); the kit contains upstream's source under that licence, and each vendored component under its own.
 
